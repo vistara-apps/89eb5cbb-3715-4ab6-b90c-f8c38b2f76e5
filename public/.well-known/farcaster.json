@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "SpendMirror 2.0",
+    "subtitle": "Built with Zara",
+    "description": "SpendMirror 2.0 is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://89eb5cbb37154ab6b90cf8c38b2f76e5-9rvg.vercel.app",
+    "splashImageUrl": "https://89eb5cbb37154ab6b90cf8c38b2f76e5-9rvg.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://89eb5cbb37154ab6b90cf8c38b2f76e5-9rvg.vercel.app/image.png",
+    "tagline": "SpendMirror 2.0",
+    "screenshotUrls": [
+      "https://89eb5cbb37154ab6b90cf8c38b2f76e5-9rvg.vercel.app/screenshot.png",
+      "https://89eb5cbb37154ab6b90cf8c38b2f76e5-9rvg.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://89eb5cbb37154ab6b90cf8c38b2f76e5-9rvg.vercel.app/api/webhook"
+  }
+}

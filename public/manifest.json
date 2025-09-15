@@ -20,7 +20,13 @@
       "https://spendmirror.app/screenshot3.png"
     ],
     "primaryCategory": "finance",
-    "tags": ["finance", "ai", "habits", "spending", "wellness"],
+    "tags": [
+      "finance",
+      "ai",
+      "habits",
+      "spending",
+      "wellness"
+    ],
     "heroImageUrl": "https://spendmirror.app/hero.png",
     "tagline": "Master your emotions, mirror your spending",
     "ogTitle": "SpendMirror 2.0 - AI-Powered Financial Wellness",
