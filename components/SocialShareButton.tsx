@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Share2, Copy, Check } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
@@ -18,25 +18,34 @@ export function SocialShareButton({
   title,
   description,
   imageUrl,
-  url = window.location.href,
+  url,
   className,
 }: SocialShareButtonProps) {
+  const [currentUrl, setCurrentUrl] = useState('');
+
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      setCurrentUrl(url || window.location.href);
+    }
+  }, [url]);
   const [isSharing, setIsSharing] = useState(false);
   const [copied, setCopied] = useState(false);
 
   const handleShare = async () => {
+    if (!currentUrl) return;
+
     setIsSharing(true);
-    
+
     try {
       if (navigator.share) {
         await navigator.share({
           title,
           text: description,
-          url,
+          url: currentUrl,
         });
       } else {
         // Fallback to copying to clipboard
-        await navigator.clipboard.writeText(`${title}\n${description}\n${url}`);
+        await navigator.clipboard.writeText(`${title}\n${description}\n${currentUrl}`);
         setCopied(true);
         setTimeout(() => setCopied(false), 2000);
       }
